@@ -1,0 +1,102 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+pipenv-venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# VS Code
+.vscode/
+
+# Logs and databases
+*.log
+logs/
+*.sqlite3
+*.db
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Python testing
+.pytest_cache/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# mypy
+.mypy_cache/
+.dmypy.json
+.dmypy/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+
+# Environment variables
+.env*
+
+# model checkpoints and artifacts
+*.params
+*.h5
+*.pt
+*.pth
+
+# Dataset caches and generated data
+*.npy
+*.npz
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*_backup.*
+
+# Editor swap files
+*~
+*.swp
+*.swo
+
+# Ignore system-specific and IDE files
+.idea/
+
+# Ignore Python compiled directories
+__pycache__/
+*/__pycache__/
+
+# Ignore build artifacts
+*.egg
+*.egg-info/
+
+# Ignore temporary Jupyter files
+.ipynb_checkpoints
+
+# Ignore local settings
+local_settings.py
